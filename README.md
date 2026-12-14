@@ -63,3 +63,5 @@ https://bunnystudio.com/integrations/mcp/
 ## License
 
 [MIT](LICENSE), for the files in this repository.
+
+The Bunny Studio name and logo, including `assets/logo.png`, are not covered by this license.
