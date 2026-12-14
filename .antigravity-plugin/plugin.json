@@ -1,0 +1,44 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "bunny-studio",
+  "displayName": "Bunny Studio",
+  "description": "Hire professional voice actors and order human voice overs and audio ads: search voices, listen to samples, get quotes, pay and review recordings.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Bunny Studio",
+    "url": "https://bunnystudio.com"
+  },
+  "homepage": "https://bunnystudio.com/integrations/mcp/",
+  "repository": "https://github.com/torreco/bunnystudio-mcp",
+  "license": "MIT",
+  "keywords": [
+    "voice over",
+    "voice actors",
+    "hire voice actors",
+    "hire voice overs",
+    "professional voice actors",
+    "voice over talent",
+    "voice talent",
+    "voice over services",
+    "professional voice over services",
+    "human voice over",
+    "commercial voice over",
+    "voice over marketplace",
+    "voice over agency",
+    "voice samples",
+    "voice over quotes",
+    "order a voice over",
+    "audio ads",
+    "audio ad production",
+    "audio ads services",
+    "audio ads agency",
+    "audio advertising agency",
+    "professional audio production"
+  ],
+  "suggestedPrompts": [
+    "Find a young adult female voice in Spanish (Latin America) for a 30-second radio ad.",
+    "I need a 30-second audio ad for my coffee shop and I do not have a script. What do you need from me?",
+    "Get a quote to hire a professional voice actor for my explainer video script in English (North America)."
+  ]
+}
