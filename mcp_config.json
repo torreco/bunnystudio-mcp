@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "bunnystudio": {
+    "mcp": {
       "serverUrl": "https://mcp.bunnystudio.com/mcp"
     }
   }
