@@ -1,6 +1,6 @@
 # Bunny Studio MCP server
 
-Order human voice over and audio ads from your AI assistant. The Bunny Studio MCP server lets an AI assistant find voice actors, listen to samples, get a quote, order, pay and review deliverables on [Bunny Studio](https://bunnystudio.com).
+Hire professional voice actors and order human voice overs and audio ads from your AI assistant. The Bunny Studio MCP server lets an AI assistant find voice actors, listen to samples, get a quote, order, pay and review deliverables on [Bunny Studio](https://bunnystudio.com).
 
 This repository describes the hosted server. It does not contain its source code.
 
@@ -35,7 +35,16 @@ Step-by-step guides for Claude, ChatGPT, Cursor, VS Code and other apps: https:/
 - Follow your projects, listen to deliverables, approve them or ask for revisions
 - Manage project members, favorites, invoices and quote PDFs
 
-The assistant always asks you before it creates a project or pays.
+## What you approve
+
+- **Orders.** You first see a preview with the script (or the brief, when Bunny Studio writes the ad), the specs and the price with its currency. The server creates a project only from that preview, and the assistant is told to wait for your yes. Creating a project does not charge you.
+- **Payments.** You choose how to pay. A charge to your account balance or Net Terms credit line needs your confirmation of the project, the amount with its currency, the payment method and the account that pays. Card and PayPal payments happen on the Bunny Studio website, through a payment link.
+- **Changes that cost money or cannot be undone.** Paid revisions and add-ons, cancellations, approving or rejecting a deliverable and choosing a contest winner need your confirmation. You see what will happen, and the fee or a warning that one may apply.
+- **Access changes.** Inviting people, changing project owners, archiving a project and changing your default workspace need your confirmation too.
+
+The server asks for these confirmations in a dialog when your app supports it. Otherwise the first request does nothing and returns a summary, and the action runs only when the assistant repeats the request after your yes in the chat.
+
+Some actions run without this extra confirmation, for example a revision or an add-on that the quote shows is free.
 
 ## Example prompts
 
@@ -50,3 +59,7 @@ Official MCP Registry name: `com.bunnystudio/mcp`
 ## Support
 
 https://bunnystudio.com/integrations/mcp/
+
+## License
+
+[MIT](LICENSE), for the files in this repository.
