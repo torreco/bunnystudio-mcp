@@ -1,6 +1,6 @@
 # Bunny Studio MCP server
 
-Hire professional voice actors and order human voice overs and audio ads from your AI assistant. The Bunny Studio MCP server lets an AI assistant find voice actors, listen to samples, get a quote, order, pay and review deliverables on [Bunny Studio](https://bunnystudio.com).
+Hire professional voice actors and order human voice overs and audio ads directly from your AI assistant. The [Bunny Studio](https://bunnystudio.com) MCP connector works with Claude, ChatGPT, Gemini, Claude Code, Cursor, VS Code, and other apps that support the Model Context Protocol (MCP). Search for professional voices, listen to samples, get quotes, place and pay for orders, and review delivered recordings, all from your chat.
 
 This repository describes the hosted server. It does not contain its source code.
 
@@ -14,10 +14,10 @@ Transport: Streamable HTTP. Sign-in: OAuth with your Bunny Studio account. No in
 
 Add the URL above as a custom connector or remote MCP server in your AI assistant, then sign in with your Bunny Studio account when asked.
 
-VS Code (GitHub Copilot), in your user `mcp.json`:
+VS Code (GitHub Copilot), in `~/.copilot/mcp-config.json` (all workspaces) or `.mcp.json` at the root of a workspace:
 
     {
-      "servers": {
+      "mcpServers": {
         "bunnystudio": {
           "type": "http",
           "url": "https://mcp.bunnystudio.com/mcp"
@@ -26,6 +26,23 @@ VS Code (GitHub Copilot), in your user `mcp.json`:
     }
 
 Step-by-step guides for Claude, ChatGPT, Cursor, VS Code and other apps: https://bunnystudio.com/integrations/mcp/
+
+## How to order a voice over or audio ad from your AI assistant
+
+1. Ask your assistant for what you need from Bunny Studio. See the [example requests](#example-requests) below.
+2. If Bunny Studio is not connected yet, your assistant can give you the link to connect it. You do this once.
+3. Give it the script, the language and the voice you want. It shows you the price.
+4. Confirm the project and choose how to pay. Creating the project never charges you.
+5. Review the recording in the chat: approve it or ask for a revision.
+
+## Example requests
+
+1. *"Get me a voice from Bunny Studio for a 30-second commercial."*
+2. *"How much does a voice over cost at Bunny Studio? I have the script."*
+3. *"Order an audio ad from Bunny Studio for my coffee shop."*
+4. *"How much is a 30-second radio ad in US English with a middle-aged female voice? I have the script."*
+5. *"Create a speedy voice over in Italian, young adult male, with this script: ..."*
+6. *"Show me the deliverables of my last project and approve the first one."*
 
 ## What you can do
 
@@ -45,12 +62,6 @@ Step-by-step guides for Claude, ChatGPT, Cursor, VS Code and other apps: https:/
 For payments from your account, these changes and access changes, the server asks for your confirmation in a dialog when your app supports it. Otherwise the first request does nothing and returns a summary, and the action runs only when the assistant repeats the request after your yes in the chat.
 
 Some actions run without this extra confirmation, for example a revision or an add-on that the quote shows is free.
-
-## Example prompts
-
-- "Find a middle-aged female voice in English (North America) for a 30-second radio ad."
-- "How much would a 300-word explainer voice over cost?"
-- "Show me the status of my latest project."
 
 ## Registry
 
