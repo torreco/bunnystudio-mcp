@@ -39,9 +39,9 @@ Step-by-step guides for Claude, ChatGPT, Gemini, Grok, Perplexity, Mistral, Curs
 
 - **Find a voice:** *"I'm making a 30-second commercial and need a professional voice actor. I'd like to find one on Bunny Studio from this chat."*
 - **Get a price:** *"I have a script and want to know how much a professional voice over would cost at Bunny Studio."*
-- **Order an audio ad:** *"I own a coffee shop and want an audio ad for it. Bunny Studio writes the script, records it with a professional voice actor and mixes it with music."*
+- **Order an audio ad:** *"I own a coffee shop and want Bunny Studio to make an audio ad for it: write the script, record it with a professional voice actor and mix it with music."*
 - **Radio ad with a specific voice:** *"I have the script for a 30-second radio ad and want it read in US English by a middle-aged woman. I'd like to know what that costs at Bunny Studio."*
-- **Fast voice over in Italian:** *"I need a voice over in Italian with a young adult male voice, as fast as possible."*
+- **Fast voice over in Italian:** *"I need a voice over in Italian with a young adult male voice from Bunny Studio, as fast as possible."*
 - **Review what was delivered:** *"I ordered a voice over on Bunny Studio and want to review what was delivered."*
 
 ## What you can do
