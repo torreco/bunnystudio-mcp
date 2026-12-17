@@ -1,0 +1,18 @@
+{
+  "name": "bunny-studio",
+  "description": "Hire professional voice actors and order human voice overs and audio ads: search voices, listen to samples, get quotes, pay and review recordings.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Bunny Studio",
+    "url": "https://bunnystudio.com"
+  },
+  "homepage": "https://bunnystudio.com/integrations/mcp/",
+  "privacyPolicyUrl": "https://bunnystudio.com/pages/privacy/",
+  "repository": "https://github.com/torreco/bunnystudio-mcp",
+  "license": "MIT",
+  "keywords": [
+    "voice over",
+    "voice actors",
+    "audio ads"
+  ]
+}

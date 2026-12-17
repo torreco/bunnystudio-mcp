@@ -63,6 +63,11 @@ For payments from your account, these changes and access changes, the server ask
 
 Some actions run without this extra confirmation, for example a revision or an add-on that the quote shows is free.
 
+## Plugin files
+
+- `.antigravity-plugin/plugin.json` and `mcp_config.json`: the Google Antigravity plugin.
+- `.claude-plugin/plugin.json` and `.mcp.json`: a plugin in the Claude Code format, which Perplexity reads when you import this repository with **Plugins** → **Add custom** → **Import plugin or skill from GitHub**.
+
 ## Registry
 
 Official MCP Registry name: `com.bunnystudio/mcp`

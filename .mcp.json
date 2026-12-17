@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bunnystudio": {
+      "type": "http",
+      "url": "https://mcp.bunnystudio.com/mcp"
+    }
+  }
+}
